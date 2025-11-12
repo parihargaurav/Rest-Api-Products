@@ -1,0 +1,80 @@
+
+[
+  {
+    "name": "iPhone 13",
+    "price": 999,
+    "featured": true,
+    "rating": 4.8,
+    "company": "apple"
+  },
+  {
+    "name": "Galaxy S22",
+    "price": 899,
+    "featured": false,
+    "rating": 4.6,
+    "company": "samsung"
+  },
+  {
+    "name": "Realme GT",
+    "price": 699,
+    "featured": true,
+    "rating": 4.7,
+    "company": "realme"
+  },
+  {
+    "name": "Dell XPS 15",
+    "price": 1299,
+    "featured": false,
+    "rating": 4.5,
+    "company": "dell"
+  },
+  {
+    "name": "iPhone 12",
+    "price": 799,
+    "featured": false,
+    "rating": 4.4,
+    "company": "apple"
+  },
+  {
+    "name": "Galaxy S21",
+    "price": 799,
+    "featured": true,
+    "rating": 4.5,
+    "company": "samsung"
+  },
+  {
+    "name": "Realme 8 Pro",
+    "price": 499,
+    "featured": false,
+    "rating": 4.3,
+    "company": "realme"
+  },
+  {
+    "name": "Dell Inspiron 15",
+    "price": 999,
+    "featured": true,
+    "rating": 4.6,
+    "company": "dell"
+  },
+  {
+    "name": "iPhone 11",
+    "price": 599,
+    "featured": false,
+    "rating": 4.2,
+    "company": "apple"
+  },
+  {
+    "name": "Galaxy S20",
+    "price": 999,
+    "featured": true,
+    "rating": 4.5,
+    "company": "samsung"
+  },
+  {
+    "name": "Realme X50",
+    "price": 399,
+    "featured": false,
+    "rating": 4.1,
+    "company": "realme"
+  }
+]
